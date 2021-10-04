@@ -2,14 +2,13 @@
 
 The most recent and exhaustive documentation for **matstanlib** is **matstanlib**'s [internal documentation](https://github.com/baribault/matstanlib/wiki/Help!#internal-documentation), which may be accessed via MATLAB's `help` command.  For example, 
 ```
-help plotdensity
+help getsamplestats
 ```
 
 Here in the wiki, we offer a brief version of the internal documentation that includes example output/figures and is more easily perused.  
 
 
 # Computing diagnostics
-### computecredint.m
 
 ### computerhat.m
 
@@ -17,14 +16,16 @@ Here in the wiki, we offer a brief version of the internal documentation that in
 
 ### computebfmi.m
 
-# Computing other metrics
+
+# Computing estimates & other metrics
+### computecredint.m
+
 ### computemcse.m
 
 ### getsamplestats.m
 
 ### computewaic.m
 
-# Post-hoc sample
 
 # Working with samples
 ### smoothdensity.m
@@ -34,6 +35,7 @@ Here in the wiki, we offer a brief version of the internal documentation that in
 ### removechain.m
 
 ### removeiters.m
+
 
 # Hypothesis testing
 ### savagedickey.m
