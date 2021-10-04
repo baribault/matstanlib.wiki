@@ -1,4 +1,4 @@
-## matstanlib documentation
+# Finding matstanlib documentation
 **matstanlib** is heavily internally documented! :tada:
 
 The most detailed documentation for each and every function in **matstanlib** is accessible with MATLAB's `help` command.  For example, try running one of the following at the MATLAB command line:
@@ -26,10 +26,10 @@ help example_correlation
 
 where it will return a high-level overview of the example model and its tutorial purpose.
 
-## Help with matstanlib
+# Help with matstanlib
 If you need additional help with **matstanlib** (and _only_ with **matstanlib**), please [open an issue](https://github.com/baribault/matstanlib/issues) here on GitHub with a detailed description of your problem.  (I also accept feature requests!!!)
 
-## Help with matstanlib's dependencies
+# Help with matstanlib's dependencies
 If you need help with any dependency of **matstanlib**, please consult that dependency's documentation, wiki, forum, etc.  (i.e., please do not open an issue here!)  
 
 If you need help with MATLAB, reference the [MATLAB documentation](https://www.mathworks.com/help/) or check out [MATLAB Answers](https://www.mathworks.com/matlabcentral/answers/).
