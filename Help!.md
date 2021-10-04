@@ -1,4 +1,4 @@
-# Finding matstanlib documentation
+# Internal documentation
 **matstanlib** is heavily internally documented! :tada:
 
 The most detailed documentation for each and every function in **matstanlib** is accessible with MATLAB's `help` command.  For example, try running one of the following at the MATLAB command line:
