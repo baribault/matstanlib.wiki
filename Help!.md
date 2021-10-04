@@ -50,7 +50,7 @@ Make sure to let Trinity know where your Stan installation is by editing:
 
 Unfortunately, it is harder to find help for the MATLAB interfaces to Stan, as neither is actively maintained and MATLAB is evidently an unpopular language in the Stan community.  Nonetheless, there are some MatlabStan users on the forum there who have offered help with issues [in the past](https://discourse.mc-stan.org/search?q=matlab).
 
-### ... that one MatlabStan edit ...
+### ... that one MatlabStan edit
 While help with **matstanlib**'s dependencies should be sought elsewhere, I will include one, single, solitary fix for MatlabStan here, as it is so frequently requested.  
 
 After following MatlabStan's installation instructions and setting the Stan path in `stan_home.m`, open up `StanModel.m` and replace line 931:
