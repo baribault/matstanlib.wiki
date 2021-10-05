@@ -3,7 +3,7 @@ While most **matstanlib** users should be fine with the default figure formattin
 # How figure formatting is set
 To change **matstanlib**'s default figure formatting, go to the `+msl` folder and open the `options.m` script.  
 
-In the first half of the file, the script sets a meta option, `figureFormattingMode`, and four formatting variables, `figScaling`, `fontSz`, `markSz`, and `linePt`.  By default, `figureFormattingMode` is set to `default`, which triggers the formatting variables to be set to their default values. 
+In the first half of the file, the script sets a meta option, `figureFormattingMode`, and four formatting variables, `figScaling`, `fontSz`, `markSz`, and `linePt`.  By default, `figureFormattingMode` is set to `'default'`, which triggers the formatting variables to be set to their default values, which should be suitable for any monitor resolution. 
 
 **Do not edit anything other than the meta option value and the formatting variable values at the top of `options.m`!  Editing or deleting anything else in the file will break matstanlib!**
 
