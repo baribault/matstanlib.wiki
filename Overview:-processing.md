@@ -1,4 +1,4 @@
-**matstanlib** includes a wide variety of functions for plotting Bayesian model output, including the latest diagnostic plots.  
+**matstanlib** includes functions for the computation of common diagnostics, estimates, and model comparison metrics, among other functions that process and/or analyze Bayesian model output, in the `processing` folder. 
 
 The most recent and exhaustive documentation for **matstanlib** is **matstanlib**'s [internal documentation](https://github.com/baribault/matstanlib/wiki/Help!#internal-documentation), which may be accessed via MATLAB's `help` command.  For example, 
 ```
